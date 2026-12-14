@@ -35,7 +35,7 @@
 
 **Tools & DevOps**
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,swagger,webstorm,vscode" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,webstorm,vscode" alt="Tools" />
 </p>
 
 ---
